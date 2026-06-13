@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <rect width="200" height="240" fill="#9B9FCC" rx="0"/>
+  <circle cx="100" cy="95" r="72" fill="#1A9080"/>
+  <text
+    x="100" y="115"
+    font-family="-apple-system, SF Pro Display, Helvetica Neue, Arial, sans-serif"
+    font-size="58" font-weight="800" fill="white"
+    text-anchor="middle" letter-spacing="-2">ML</text>
+  <circle cx="154" cy="148" r="16" fill="white"/>
+  <circle cx="154" cy="148" r="13" fill="#1A9080"/>
+  <polyline
+    points="147,148 152,154 162,142"
+    stroke="white" stroke-width="2.5"
+    stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text
+    x="100" y="200"
+    font-family="-apple-system, SF Pro Display, Helvetica Neue, Arial, sans-serif"
+    font-size="22" font-weight="600" fill="white"
+    text-anchor="middle" letter-spacing="0.2">MedLog</text>
+</svg>

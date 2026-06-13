@@ -1,0 +1,16 @@
+export const C = {
+  bg:             '#F2F2F7',
+  surface:        '#FFFFFF',
+  navy:           '#0D1B4B',
+  teal:           '#0E8A7A',
+  tealLight:      '#E6F4F2',
+  taken:          '#34C759',
+  missed:         '#FF3B30',
+  amber:          '#FF9500',
+  border:         '#C6C6C8',
+  labelPrimary:   '#000000',
+  labelSecondary: '#6B6B6B',
+  labelTertiary:  '#ABABAB',
+  sectionBg:      '#F2F2F7',
+  swatches: ['#F0F9FF', '#F8F7FF', '#F0FDF4', '#FFFBEB', '#FFF1F2', '#F8FAFC'],
+} as const;
